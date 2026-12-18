@@ -5,273 +5,338 @@
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <meta
       name="description"
-      content="Избранные проекты OFficer: веб-разработка, студенческие сервисы, игры и музыка."
+      content="Проекты OFficer: веб-разработка, студенческие сервисы, 2D RPG и музыка."
     />
+    <meta name="theme-color" content="#141415" />
     <link rel="icon" href="icon.svg" type="image/svg+xml" />
-    <title>OFficer / Избранные проекты</title>
+    <title>OFficer — Сайты и сервисы для студентов</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="look.css" />
   </head>
   <body>
     <a class="skip" href="#main">К содержанию</a>
+
     <header class="top" id="top">
-      <div class="wrap">
-        <a class="brand" href="#top"><span>OF</span>ficer</a>
-        <nav aria-label="Разделы">
-          <a href="#projects">Разработка</a><a href="#creative">Творчество</a>
+      <div class="wrap top-inner">
+        <a class="brand" href="#top">OFficer</a>
+        <nav class="nav" aria-label="Разделы">
+          <a href="#projects">Разработка</a>
+          <a href="#creative">Творчество</a>
         </nav>
-        <a class="git" href="https://github.com/FirstOFficer1"
-          >GitHub <span aria-hidden="true">↗</span></a
+        <a
+          class="top-link"
+          href="https://github.com/FirstOFficer1"
+          target="_blank"
+          rel="noopener noreferrer"
         >
+          GitHub
+          <svg class="icon" viewBox="0 0 16 16" aria-hidden="true">
+            <path d="M5 11L11 5M6 5h5v5" />
+          </svg>
+        </a>
       </div>
     </header>
+
     <main id="main">
       <section class="hero">
-        <div class="wrap">
-          <p class="label mono">Портфолио OFficer</p>
-          <h1>Избранные <span>проекты</span></h1>
-          <p class="intro">
-            Делаю сайты и сервисы для студентов. В свободное время создаю игры и
-            пишу музыку.
-          </p>
-          <a class="button" href="#projects"
-            >Смотреть проекты <span aria-hidden="true">↓</span></a
-          >
-          <div class="art">
-            <img width="520" height="500" src="knot.svg" alt="" />
+        <div class="wrap hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow mono">OFficer · Веб-разработка</p>
+            <h1>Сайты и сервисы для студентов</h1>
+            <p class="intro">
+              Делаю адаптивную вёрстку и инструменты на Python для учёбы. В
+              свободное время работаю над 2D RPG «Осколки вечности» и пишу музыку
+              как OFficerYT.
+            </p>
+            <div class="actions">
+              <a class="button primary" href="#projects">Смотреть проекты</a>
+              <a
+                class="button secondary"
+                href="https://github.com/FirstOFficer1"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                GitHub
+                <svg class="icon" viewBox="0 0 16 16" aria-hidden="true">
+                  <path d="M5 11L11 5M6 5h5v5" />
+                </svg>
+              </a>
+            </div>
           </div>
+
+          <aside class="index-card" aria-label="Каталог работ">
+            <div class="index-head mono">
+              <span>Каталог работ</span>
+              <span>4 проекта</span>
+            </div>
+            <ul class="index-list">
+              <li>
+                <a class="index-row" href="#studline">
+                  <span class="index-num mono">01</span>
+                  <span class="index-title">Studline</span>
+                  <span class="index-tag mono">Вёрстка</span>
+                </a>
+              </li>
+              <li>
+                <a class="index-row" href="#elschedule">
+                  <span class="index-num mono">02</span>
+                  <span class="index-title">Электронное расписание</span>
+                  <span class="index-tag mono">Python</span>
+                </a>
+              </li>
+              <li>
+                <a class="index-row" href="#creative">
+                  <span class="index-num mono">03</span>
+                  <span class="index-title">Осколки вечности</span>
+                  <span class="index-tag mono">2D RPG</span>
+                </a>
+              </li>
+              <li>
+                <a class="index-row" href="#creative">
+                  <span class="index-num mono">04</span>
+                  <span class="index-title">Смятый лист</span>
+                  <span class="index-tag mono">Музыка</span>
+                </a>
+              </li>
+            </ul>
+          </aside>
         </div>
       </section>
+
       <section class="section" id="projects">
         <div class="wrap">
           <header class="section-head">
             <h2>Разработка</h2>
-            <span class="mono">01 / 02</span>
+            <span class="section-meta mono">2 проекта</span>
           </header>
-          <article class="case">
+
+          <article class="case" id="studline">
             <div
               class="viz stud-shots"
               role="group"
               aria-label="Скриншоты Studline"
             >
-              <figure>
+              <figure class="shot-desktop">
                 <a
                   href="studline-desktop.jpg"
                   aria-label="Открыть десктопный скриншот Studline"
-                  ><img
+                >
+                  <img
                     src="studline-desktop.jpg"
                     width="1348"
                     height="760"
                     alt="Главный экран Studline на широком экране"
-                /></a>
-                <figcaption>Десктоп</figcaption>
+                  />
+                </a>
+                <figcaption class="mono">Десктоп</figcaption>
               </figure>
-              <figure>
+              <figure class="shot-mobile">
                 <a
                   href="studline-mobile.jpg"
                   aria-label="Открыть мобильный скриншот Studline"
-                  ><img
+                >
+                  <img
                     src="studline-mobile.jpg"
                     width="390"
                     height="810"
                     alt="Главный экран Studline в мобильной вёрстке"
-                /></a>
-                <figcaption>Телефон</figcaption>
+                  />
+                </a>
+                <figcaption class="mono">Телефон</figcaption>
               </figure>
             </div>
-            <div class="body">
-              <p class="kicker mono">Командный проект / Веб</p>
+
+            <div class="case-body">
+              <p class="kicker mono">01 · Командный проект · HTML, CSS, Figma</p>
               <h3>Studline</h3>
-              <p>
+              <p class="case-text">
                 Лендинг студенческого медиацентра. В команде отвечал за
-                адаптивную вёрстку по макету Figma.
+                адаптивную вёрстку по макету из Figma для десктопа и мобильных
+                экранов.
               </p>
               <div class="links">
                 <a
-                  class="button"
+                  class="button primary sm"
                   href="https://firstofficer1.github.io/Studline-Land/versions/responsive/"
-                  >Открыть демо</a
-                ><a
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Открыть демо
+                </a>
+                <a
                   class="textlink"
                   href="https://github.com/FirstOFficer1/Studline-Land"
-                  >Код Studline</a
+                  target="_blank"
+                  rel="noopener noreferrer"
                 >
+                  Исходный код
+                  <svg class="icon" viewBox="0 0 16 16" aria-hidden="true">
+                    <path d="M5 11L11 5M6 5h5v5" />
+                  </svg>
+                </a>
               </div>
-              <details>
-                <summary>Что можно посмотреть</summary>
-                <p>
-                  Нажми на любой из двух скриншотов, чтобы открыть его в полном
-                  размере.
-                </p>
-              </details>
             </div>
           </article>
-          <article class="case">
-            <div class="viz green">
-              <svg viewBox="0 0 380 205" aria-hidden="true">
-                <rect
-                  x="24"
-                  y="20"
-                  width="332"
-                  height="165"
-                  rx="10"
-                  fill="#1e2c22"
-                  stroke="#9bbba1"
-                />
-                <path d="M24 50h332" stroke="#5d7e63" />
-                <circle cx="41" cy="35" r="3" fill="#d9ff79" />
-                <text
-                  x="54"
-                  y="39"
-                  fill="#e1efe2"
-                  font-family="system-ui,sans-serif"
-                  font-size="13"
-                  font-weight="650"
-                >
-                  ElSchedule
-                </text>
-                <rect
-                  x="38"
-                  y="63"
-                  width="109"
-                  height="108"
-                  rx="6"
-                  fill="#344b37"
-                />
-                <rect
-                  x="163"
-                  y="63"
-                  width="177"
-                  height="30"
-                  rx="6"
-                  fill="#425e43"
-                />
-                <rect
-                  x="163"
-                  y="102"
-                  width="177"
-                  height="30"
-                  rx="6"
-                  fill="#334b36"
-                />
-                <rect
-                  x="163"
-                  y="141"
-                  width="177"
-                  height="30"
-                  rx="6"
-                  fill="#334b36"
-                />
-                <g fill="#d9ff79">
-                  <rect x="50" y="81" width="69" height="7" rx="3" />
-                  <rect x="175" y="75" width="25" height="6" rx="3" />
-                  <rect x="175" y="114" width="25" height="6" rx="3" />
-                  <rect x="175" y="153" width="25" height="6" rx="3" />
-                </g>
-                <g fill="#a3c6a9">
-                  <rect x="50" y="102" width="54" height="5" rx="2" />
-                  <rect x="50" y="118" width="62" height="5" rx="2" />
-                  <rect x="50" y="134" width="45" height="5" rx="2" />
-                  <rect x="216" y="75" width="97" height="6" rx="3" />
-                  <rect x="216" y="114" width="61" height="6" rx="3" />
-                  <rect x="216" y="153" width="83" height="6" rx="3" />
-                </g>
-              </svg>
-              <p class="caption">Иллюстрация / панель расписания</p>
+
+          <article class="case" id="elschedule">
+            <div class="viz">
+              <div
+                class="panel-preview"
+                role="img"
+                aria-label="Превью веб-панели ElSchedule с проверкой диффа из Excel перед импортом"
+              >
+                <div class="panel-bar">
+                  <div class="panel-title mono">
+                    <span class="status-dot" aria-hidden="true"></span>
+                    <span>ElSchedule · Импорт Excel</span>
+                  </div>
+                  <span class="panel-file mono">raspisanie_osen.xlsx</span>
+                </div>
+
+                <div class="panel-stats mono">
+                  <span class="stat-pos">+14 добавлено</span>
+                  <span class="stat-warn">3 изменено</span>
+                  <span class="stat-neg">1 удалено</span>
+                </div>
+
+                <div class="panel-rows">
+                  <div class="panel-row">
+                    <span class="diff-sign stat-pos mono">+</span>
+                    <span class="row-time mono">08:30</span>
+                    <span class="row-name">ИТ-21 · Алгоритмы и структуры</span>
+                    <span class="row-room mono">ауд. 304</span>
+                  </div>
+                  <div class="panel-row">
+                    <span class="diff-sign stat-warn mono">~</span>
+                    <span class="row-time mono">10:15</span>
+                    <span class="row-name">ИТ-21 · Базы данных</span>
+                    <span class="row-room mono">212 → 218</span>
+                  </div>
+                  <div class="panel-row">
+                    <span class="diff-sign stat-pos mono">+</span>
+                    <span class="row-time mono">12:00</span>
+                    <span class="row-name">ПМ-22 · Дискретная математика</span>
+                    <span class="row-room mono">ауд. 105</span>
+                  </div>
+                </div>
+
+                <div class="panel-foot">
+                  <span class="panel-note mono">
+                    Откат к предыдущей версии доступен
+                  </span>
+                  <span class="panel-chip mono">Применить</span>
+                </div>
+              </div>
             </div>
-            <div class="body">
-              <p class="kicker mono">Студенческий сервис / Python</p>
+
+            <div class="case-body">
+              <p class="kicker mono">02 · Студенческий сервис · Python, VK, Telegram</p>
               <h3>Электронное расписание</h3>
-              <p>
-                Боты в VK и Telegram для расписания, заметок и напоминаний. В
-                веб-панели можно просмотреть данные из Excel до импорта и
-                откатить изменения.
+              <p class="case-text">
+                Боты в VK и Telegram для расписания, заметок и напоминаний перед
+                парами. В веб-панели администратор проверяет дифф из Excel до
+                импорта и может откатить последнее обновление.
               </p>
               <div class="links">
                 <a
-                  class="button"
+                  class="button primary sm"
                   href="https://github.com/FirstOFficer1/bot#readme"
-                  >Код и описание</a
+                  target="_blank"
+                  rel="noopener noreferrer"
                 >
+                  Код и описание
+                </a>
               </div>
-              <details>
-                <summary>Как это устроено</summary>
-                <p>
-                  Студенты получают расписание в мессенджере, а обновления
-                  загружаются через отдельную веб-панель.
-                </p>
-              </details>
             </div>
           </article>
         </div>
       </section>
-      <section class="section" id="creative">
+
+      <section class="section creative-section" id="creative">
         <div class="wrap">
           <header class="section-head">
             <h2>За пределами веба</h2>
-            <span class="mono">02 / 02</span>
+            <span class="section-meta mono">Личные проекты</span>
           </header>
+
           <div class="shelf">
-            <article class="mini">
-              <svg
-                class="glyph"
-                viewBox="0 0 56 56"
-                fill="none"
-                aria-hidden="true"
-              >
-                <path
-                  d="M8 47V22h8v8h8V17h8v13h8v-8h8v25H8ZM24 47V37h8v10M11 16V9h8M37 9h8v7"
-                  stroke="currentColor"
-                  stroke-width="2.5"
-                />
-              </svg>
-              <h3>Осколки вечности</h3>
-              <p>2D RPG</p>
+            <article class="mini music-card">
+              <img
+                class="cover-thumb"
+                src="https://i.scdn.co/image/ab67616d0000b273f6bbd022da5f79cdc747aca0"
+                width="88"
+                height="88"
+                loading="lazy"
+                alt="Обложка сингла «Смятый лист»"
+              />
+              <div class="mini-body">
+                <p class="kicker mono">04 · Музыка · OFficerYT</p>
+                <h3>Смятый лист</h3>
+                <p class="case-text">
+                  Первый опубликованный сингл под именем OFficerYT
+                </p>
+                <div class="links">
+                  <a
+                    class="textlink"
+                    href="https://open.spotify.com/track/2d1PAYZQlg9bxmgdIfiwXv"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Spotify
+                    <svg class="icon" viewBox="0 0 16 16" aria-hidden="true">
+                      <path d="M5 11L11 5M6 5h5v5" />
+                    </svg>
+                  </a>
+                  <a
+                    class="textlink"
+                    href="https://music.yandex.ru/album/45071510/track/158567105"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Яндекс Музыка
+                    <svg class="icon" viewBox="0 0 16 16" aria-hidden="true">
+                      <path d="M5 11L11 5M6 5h5v5" />
+                    </svg>
+                  </a>
+                  <a class="textlink" href="music/">
+                    Сайт OFficerYT
+                    <svg class="icon" viewBox="0 0 16 16" aria-hidden="true">
+                      <path d="M5 11L11 5M6 5h5v5" />
+                    </svg>
+                  </a>
+                </div>
+              </div>
             </article>
-            <article class="mini">
-              <svg
-                class="glyph"
-                viewBox="0 0 56 56"
-                fill="none"
-                aria-hidden="true"
-              >
-                <circle
-                  cx="28"
-                  cy="28"
-                  r="21"
-                  stroke="currentColor"
-                  stroke-width="2.5"
-                />
-                <path
-                  d="M13 29h5l4-8 5 15 5-18 5 12h6"
-                  stroke="currentColor"
-                  stroke-width="2.5"
-                  stroke-linejoin="round"
-                />
-              </svg>
-              <p class="kicker mono">Музыка / OFficerYT</p>
-              <h3>Смятый лист</h3>
-              <p>Первый опубликованный сингл под именем OFficerYT.</p>
-              <div class="links">
-                <a
-                  class="textlink"
-                  href="https://open.spotify.com/track/2d1PAYZQlg9bxmgdIfiwXv"
-                  >Слушать в Spotify</a
-                ><a
-                  class="textlink"
-                  href="https://music.yandex.ru/album/45071510/track/158567105"
-                  >Яндекс Музыка</a
-                >
-                <a class="textlink" href="music/">Официальный сайт OFficerYT ↗</a>
+
+            <article class="mini game-card">
+              <div class="mini-body">
+                <p class="kicker mono">03 · Игра · В разработке</p>
+                <h3>Осколки вечности</h3>
+                <p class="case-text">2D RPG — личный игровой проект</p>
               </div>
             </article>
           </div>
         </div>
       </section>
     </main>
+
     <footer class="foot">
-      <div class="wrap">
-        <p>OFficer / Избранные проекты</p>
-        <a href="https://github.com/FirstOFficer1">Профиль на GitHub</a>
+      <div class="wrap foot-inner">
+        <p>OFficer</p>
+        <div class="foot-links">
+          <a
+            href="https://github.com/FirstOFficer1"
+            target="_blank"
+            rel="noopener noreferrer"
+            >GitHub</a
+          >
+          <a href="music/">OFficerYT</a>
+        </div>
       </div>
     </footer>
   </body>

@@ -569,10 +569,18 @@ figcaption {
 }
 
 .kicker {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  flex-wrap: wrap;
   font-size: 12px;
   line-height: 16px;
   letter-spacing: 0.01em;
   color: var(--text-muted);
+}
+
+.kicker-num {
+  color: var(--text-secondary);
 }
 
 h3 {

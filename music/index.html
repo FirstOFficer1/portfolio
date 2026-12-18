@@ -409,9 +409,17 @@
       }
 
       .cat-meta {
+        display: flex;
+        align-items: baseline;
+        gap: 10px;
+        flex-wrap: wrap;
         font-size: 12px;
         line-height: 16px;
         color: var(--text-muted);
+      }
+
+      .cat-num {
+        color: var(--text-secondary);
       }
 
       .lead-body h3 {
@@ -648,6 +656,12 @@
         font-weight: 500;
       }
 
+      .foot-right {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+      }
+
       /* Responsive */
       @media (max-width: 860px) {
         .hero-grid {
@@ -765,7 +779,7 @@
       <section class="hero">
         <div class="wrap hero-grid">
           <div>
-            <p class="eyebrow mono">Независимый музыкальный проект · Россия</p>
+            <p class="eyebrow mono">Независимый музыкальный проект, Россия</p>
             <h1 class="display">OFficerYT</h1>
             <p class="lede">Музыка, в которой остаются воспоминания</p>
             <p class="hero-sub">
@@ -799,7 +813,7 @@
             <figcaption class="cover-caption">
               <div>
                 <div class="cover-name">Смятый лист</div>
-                <div class="cover-meta mono">Сингл · 2026</div>
+                <div class="cover-meta mono">Сингл, 2026</div>
               </div>
               <span class="cover-status mono">
                 <span class="status-dot" aria-hidden="true"></span>
@@ -814,7 +828,7 @@
         <div class="wrap">
           <header class="section-head">
             <h2 class="display">Релизы</h2>
-            <p class="count mono">3 трека · 2026</p>
+            <p class="count mono">3 трека, 2026</p>
           </header>
 
           <article class="lead-track">
@@ -828,7 +842,10 @@
               />
             </div>
             <div class="lead-body">
-              <p class="cat-meta mono">01 · Опубликован · Single</p>
+              <p class="cat-meta mono">
+                <span class="cat-num">01</span>
+                <span>Опубликован, сингл</span>
+              </p>
               <h3 class="display">Смятый лист</h3>
               <p class="track-desc">
                 Ностальгия, случайная встреча и рисунок, который хочется
@@ -863,7 +880,10 @@
 
           <div class="catalogue-grid">
             <article class="cat-card">
-              <p class="cat-meta mono">02 · Релиз</p>
+              <p class="cat-meta mono">
+                <span class="cat-num">02</span>
+                <span>Релиз</span>
+              </p>
               <h3 class="display">410</h3>
               <p class="track-desc">
                 Автобус между зимой и летом. Сон о месте, куда всегда хочется
@@ -885,7 +905,10 @@
             </article>
 
             <article class="cat-card">
-              <p class="cat-meta mono">03 · Музыкальный проект</p>
+              <p class="cat-meta mono">
+                <span class="cat-num">03</span>
+                <span>Музыкальный проект</span>
+              </p>
               <h3 class="display">Не обещай мне чудес</h3>
               <p class="track-desc">
                 Новый год, свет фонарей и надежда, которая остаётся даже после
@@ -1019,8 +1042,11 @@
 
     <footer>
       <div class="wrap footgrid">
-        <span><strong>OFficerYT</strong> · официальный сайт музыкального проекта</span>
-        <span>© 2026 · <a href="../">Портфолио OFficer</a></span>
+        <span><strong>OFficerYT</strong> — официальный сайт музыкального проекта</span>
+        <span class="foot-right">
+          <span>© 2026</span>
+          <a href="../">Портфолио OFficer</a>
+        </span>
       </div>
     </footer>
   </body>

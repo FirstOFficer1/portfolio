@@ -1,0 +1,67 @@
+{
+  "artist": {
+    "name": "OFficerYT",
+    "spotifyId": "528ZPjEq0iC5g765m1RNIS",
+    "appleMusicId": "6836360268",
+    "deezerId": "431805852",
+    "yandexArtistId": "27011042",
+    "spotifyUrl": "https://open.spotify.com/artist/528ZPjEq0iC5g765m1RNIS",
+    "yandexUrl": "https://music.yandex.ru/artist/27011042",
+    "appleMusicUrl": "https://music.apple.com/ru/artist/officeryt/6836360268",
+    "vkUrl": "https://vk.ru/club243983584"
+  },
+  "updatedAt": "2026-12-28T18:05:12Z",
+  "releases": [
+    {
+      "id": "410",
+      "title": "410",
+      "type": "single",
+      "status": "published",
+      "releaseDate": "2026-12-19",
+      "description": "Автобус между зимой и летом. Сон о месте, куда всегда хочется вернуться.",
+      "cover": "covers/410.jpg",
+      "links": {
+        "yandex": "https://music.yandex.ru/artist/27011042",
+        "appleMusic": "https://music.apple.com/ru/album/410-single/6845935203?uo=4",
+        "deezer": "https://www.deezer.com/album/1173341002",
+        "spotify": "https://open.spotify.com/track/2VcuwJAkEyLQKXsppOYm2S"
+      },
+      "sourceIds": {
+        "appleMusic": "6845935203",
+        "deezer": "1173341002",
+        "spotifyTrack": "2VcuwJAkEyLQKXsppOYm2S"
+      }
+    },
+    {
+      "id": "smyatyi-list",
+      "title": "Смятый лист",
+      "type": "single",
+      "status": "published",
+      "releaseDate": "2026-12-05",
+      "description": "Ностальгия, случайная встреча и рисунок, который хочется сохранить.",
+      "cover": "covers/smyatyi-list.jpg",
+      "links": {
+        "spotify": "https://open.spotify.com/track/2d1PAYZQlg9bxmgdIfiwXv",
+        "yandex": "https://music.yandex.ru/album/45071510/track/158567105",
+        "appleMusic": "https://music.apple.com/ru/album/%D1%81%D0%BC%D1%8F%D1%82%D1%8B%D0%B9-%D0%BB%D0%B8%D1%81%D1%82-single/6836360267?uo=4",
+        "deezer": "https://www.deezer.com/album/1162742012"
+      },
+      "sourceIds": {
+        "appleMusic": "6836360267",
+        "deezer": "1162742012",
+        "spotifyTrack": "2d1PAYZQlg9bxmgdIfiwXv"
+      }
+    },
+    {
+      "id": "ne-obeshchai-mne-chudes",
+      "title": "Не обещай мне чудес",
+      "type": "single",
+      "status": "upcoming",
+      "releaseDate": null,
+      "description": "Новый год, свет фонарей и надежда, которая остаётся даже после праздника.",
+      "cover": null,
+      "links": {},
+      "sourceIds": {}
+    }
+  ]
+}

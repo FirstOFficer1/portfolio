@@ -18,6 +18,12 @@
       property="og:url"
       content="https://firstofficer1.github.io/portfolio/music/"
     />
+    <meta
+      property="og:image"
+      content="https://firstofficer1.github.io/portfolio/music/covers/410.jpg"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="../icon.svg" type="image/svg+xml" />
     <title>OFficerYT — музыка, которая остаётся</title>
     <link
       rel="canonical"
@@ -157,7 +163,7 @@
         line-height: 1;
         font-weight: 500;
         color: var(--text);
-        letter-spacing: -0.01em;
+        letter-spacing: 0;
       }
 
       .navlinks {
@@ -180,7 +186,7 @@
 
       /* Hero */
       .hero {
-        padding: 64px 0 72px;
+        padding: 64px 0;
         border-bottom: 1px solid var(--line);
       }
 
@@ -347,7 +353,7 @@
 
       /* Sections */
       .section {
-        padding: 72px 0;
+        padding: 64px 0;
         border-bottom: 1px solid var(--line);
       }
 
@@ -411,8 +417,8 @@
       .cat-meta {
         display: flex;
         align-items: baseline;
-        gap: 10px;
-        flex-wrap: wrap;
+        gap: 8px;
+        flex-wrap: nowrap;
         font-size: 12px;
         line-height: 16px;
         color: var(--text-muted);
@@ -420,6 +426,11 @@
 
       .cat-num {
         color: var(--text-secondary);
+        flex-shrink: 0;
+      }
+
+      .cat-meta > span:last-child {
+        min-width: 0;
       }
 
       .lead-body h3 {
@@ -447,7 +458,7 @@
       .textlink {
         display: inline-flex;
         align-items: center;
-        gap: 6px;
+        gap: 8px;
         font-size: 14px;
         line-height: 20px;
         font-weight: 500;
@@ -478,6 +489,28 @@
         display: flex;
         flex-direction: column;
         gap: 12px;
+      }
+
+      .cat-head {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+      }
+
+      .cat-thumb {
+        width: 56px;
+        height: 56px;
+        border-radius: 8px;
+        object-fit: cover;
+        flex-shrink: 0;
+        border: 1px solid var(--line);
+      }
+
+      .cat-head-text {
+        display: flex;
+        flex-direction: column;
+        gap: 4px;
+        min-width: 0;
       }
 
       .cat-card h3 {
@@ -530,7 +563,7 @@
       }
 
       .details {
-        margin-top: 28px;
+        margin-top: 32px;
         background: var(--surface);
         border: 1px solid var(--line);
         border-radius: 12px;
@@ -542,7 +575,7 @@
         align-items: center;
         justify-content: space-between;
         gap: 16px;
-        padding: 14px 0;
+        padding: 16px 0;
         font-size: 14px;
         line-height: 20px;
       }
@@ -611,9 +644,9 @@
       .socials a {
         display: inline-flex;
         align-items: center;
-        gap: 6px;
+        gap: 8px;
         height: 36px;
-        padding: 0 14px;
+        padding: 0 16px;
         border-radius: 8px;
         background: var(--surface);
         border: 1px solid var(--line);
@@ -756,6 +789,7 @@
           "https://open.spotify.com/artist/528ZPjEq0iC5g765m1RNIS",
           "https://music.yandex.ru/artist/27011042",
           "https://vk.ru/club243983584",
+          "https://t.me/OFficerYT",
           "https://github.com/FirstOFficer1"
         ]
       }
@@ -802,17 +836,18 @@
             </div>
           </div>
 
+          <!-- HERO_COVER:START -->
           <figure class="cover-card">
             <img
-              src="https://i.scdn.co/image/ab67616d0000b273f6bbd022da5f79cdc747aca0"
-              alt="Обложка сингла «Смятый лист»"
-              width="640"
-              height="640"
+              src="covers/410.jpg"
+              alt="Обложка релиза «410»"
+              width="600"
+              height="600"
               fetchpriority="high"
             />
             <figcaption class="cover-caption">
               <div>
-                <div class="cover-name">Смятый лист</div>
+                <div class="cover-name">410</div>
                 <div class="cover-meta mono">Сингл, 2026</div>
               </div>
               <span class="cover-status mono">
@@ -821,36 +856,96 @@
               </span>
             </figcaption>
           </figure>
+          <!-- HERO_COVER:END -->
         </div>
       </section>
 
       <section class="section" id="tracks">
-        <div class="wrap">
+        <div class="wrap" id="releases-container">
+          <!-- RELEASES:START -->
           <header class="section-head">
             <h2 class="display">Релизы</h2>
-            <p class="count mono">3 трека, 2026</p>
+            <p class="count mono">2 релиза, 1 в работе, 2026</p>
           </header>
 
           <article class="lead-track">
             <div class="lead-art">
               <img
                 loading="lazy"
-                width="640"
-                height="640"
-                alt="Обложка сингла «Смятый лист»"
-                src="https://i.scdn.co/image/ab67616d0000b273f6bbd022da5f79cdc747aca0"
+                width="600"
+                height="600"
+                alt="Обложка релиза «410»"
+                src="covers/410.jpg"
               />
             </div>
             <div class="lead-body">
               <p class="cat-meta mono">
                 <span class="cat-num">01</span>
-                <span>Опубликован, сингл</span>
+                <span>Опубликован, сингл, 2026</span>
               </p>
-              <h3 class="display">Смятый лист</h3>
-              <p class="track-desc">
-                Ностальгия, случайная встреча и рисунок, который хочется
-                сохранить.
-              </p>
+              <h3 class="display">410</h3>
+              <p class="track-desc">Автобус между зимой и летом. Сон о месте, куда всегда хочется вернуться.</p>
+              <div class="track-links">
+                <a
+                  class="textlink"
+                  href="https://open.spotify.com/track/2VcuwJAkEyLQKXsppOYm2S"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Spotify
+                  <svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11L11 5M6 5h5v5" /></svg>
+                </a>
+                <a
+                  class="textlink"
+                  href="https://music.yandex.ru/artist/27011042"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Яндекс Музыка
+                  <svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11L11 5M6 5h5v5" /></svg>
+                </a>
+                <a
+                  class="textlink"
+                  href="https://music.apple.com/ru/album/410-single/6845935203?uo=4"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Apple Music
+                  <svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11L11 5M6 5h5v5" /></svg>
+                </a>
+                <a
+                  class="textlink"
+                  href="https://www.deezer.com/album/1173341002"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Deezer
+                  <svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11L11 5M6 5h5v5" /></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <div class="catalogue-grid">
+            <article class="cat-card">
+              <div class="cat-head">
+                <img
+                  class="cat-thumb"
+                  loading="lazy"
+                  width="56"
+                  height="56"
+                  alt="Обложка релиза «Смятый лист»"
+                  src="covers/smyatyi-list.jpg"
+                />
+                <div class="cat-head-text">
+                  <p class="cat-meta mono">
+                    <span class="cat-num">02</span>
+                    <span>Опубликован, сингл, 2026</span>
+                  </p>
+                  <h3 class="display">Смятый лист</h3>
+                </div>
+              </div>
+              <p class="track-desc">Ностальгия, случайная встреча и рисунок, который хочется сохранить.</p>
               <div class="track-links">
                 <a
                   class="textlink"
@@ -859,9 +954,7 @@
                   rel="noopener noreferrer"
                 >
                   Spotify
-                  <svg class="icon" viewBox="0 0 16 16" aria-hidden="true">
-                    <path d="M5 11L11 5M6 5h5v5" />
-                  </svg>
+                  <svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11L11 5M6 5h5v5" /></svg>
                 </a>
                 <a
                   class="textlink"
@@ -870,55 +963,41 @@
                   rel="noopener noreferrer"
                 >
                   Яндекс Музыка
-                  <svg class="icon" viewBox="0 0 16 16" aria-hidden="true">
-                    <path d="M5 11L11 5M6 5h5v5" />
-                  </svg>
+                  <svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11L11 5M6 5h5v5" /></svg>
                 </a>
-              </div>
-            </div>
-          </article>
-
-          <div class="catalogue-grid">
-            <article class="cat-card">
-              <p class="cat-meta mono">
-                <span class="cat-num">02</span>
-                <span>Релиз</span>
-              </p>
-              <h3 class="display">410</h3>
-              <p class="track-desc">
-                Автобус между зимой и летом. Сон о месте, куда всегда хочется
-                вернуться.
-              </p>
-              <div class="track-links">
                 <a
                   class="textlink"
-                  href="https://open.spotify.com/artist/528ZPjEq0iC5g765m1RNIS"
+                  href="https://music.apple.com/ru/album/%D1%81%D0%BC%D1%8F%D1%82%D1%8B%D0%B9-%D0%BB%D0%B8%D1%81%D1%82-single/6836360267?uo=4"
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  Профиль артиста
-                  <svg class="icon" viewBox="0 0 16 16" aria-hidden="true">
-                    <path d="M5 11L11 5M6 5h5v5" />
-                  </svg>
+                  Apple Music
+                  <svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11L11 5M6 5h5v5" /></svg>
+                </a>
+                <a
+                  class="textlink"
+                  href="https://www.deezer.com/album/1162742012"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Deezer
+                  <svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11L11 5M6 5h5v5" /></svg>
                 </a>
               </div>
             </article>
-
             <article class="cat-card">
               <p class="cat-meta mono">
                 <span class="cat-num">03</span>
-                <span>Музыкальный проект</span>
+                <span>В работе</span>
               </p>
               <h3 class="display">Не обещай мне чудес</h3>
-              <p class="track-desc">
-                Новый год, свет фонарей и надежда, которая остаётся даже после
-                праздника.
-              </p>
+              <p class="track-desc">Новый год, свет фонарей и надежда, которая остаётся даже после праздника.</p>
               <div class="track-links">
                 <a class="textlink" href="#contact">Связаться с артистом</a>
               </div>
             </article>
           </div>
+          <!-- RELEASES:END -->
         </div>
       </section>
 
@@ -1017,6 +1096,16 @@
                   </svg>
                 </a>
                 <a
+                  href="https://t.me/OFficerYT"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Telegram
+                  <svg class="icon" viewBox="0 0 16 16" aria-hidden="true">
+                    <path d="M5 11L11 5M6 5h5v5" />
+                  </svg>
+                </a>
+                <a
                   href="https://github.com/FirstOFficer1"
                   target="_blank"
                   rel="noopener noreferrer"
@@ -1049,5 +1138,405 @@
         </span>
       </div>
     </footer>
+
+    <script>
+      (function () {
+        if (location.protocol === "file:") return;
+
+        var TYPE_LABELS = { single: "Сингл", ep: "EP", album: "Альбом" };
+        var PLATFORM_ORDER = [
+          ["spotify", "Spotify"],
+          ["yandex", "Яндекс Музыка"],
+          ["appleMusic", "Apple Music"],
+          ["deezer", "Deezer"]
+        ];
+
+        function safeUrl(value) {
+          if (typeof value !== "string") return "";
+          var trimmed = value.trim();
+          return trimmed.indexOf("https://") === 0 ? trimmed : "";
+        }
+
+        function safeCover(value) {
+          if (typeof value !== "string") return "";
+          var trimmed = value.trim();
+          if (/^covers\/[a-z0-9._-]+\.(?:jpg|jpeg|png|webp)$/.test(trimmed)) {
+            return trimmed;
+          }
+          if (trimmed.indexOf("https://is1-ssl.mzstatic.com/") === 0) {
+            return trimmed;
+          }
+          return "";
+        }
+
+        function stripSuffix(title) {
+          var raw = String(title || "").trim();
+          var m = raw.match(/\s*[-–—]\s*(single|ep)\s*$/i);
+          if (m) return { title: raw.slice(0, m.index).trim(), suffix: m[1].toLowerCase() };
+          m = raw.match(/\s*\(\s*(single|ep)\s*\)\s*$/i);
+          if (m) return { title: raw.slice(0, m.index).trim(), suffix: m[1].toLowerCase() };
+          return { title: raw, suffix: null };
+        }
+
+        function normalizeTitle(title) {
+          var base = stripSuffix(title).title.toLowerCase().replace(/ё/g, "е");
+          try {
+            return base.replace(/[^\p{L}\p{N}\s]/gu, " ").replace(/\s+/g, " ").trim();
+          } catch (e) {
+            return base.replace(/[^a-z0-9а-я\s]/gi, " ").replace(/\s+/g, " ").trim();
+          }
+        }
+
+        function pluralRu(n, one, few, many) {
+          var nAbs = Math.abs(n) % 100;
+          var n1 = nAbs % 10;
+          if (nAbs >= 11 && nAbs <= 19) return many;
+          if (n1 >= 2 && n1 <= 4) return few;
+          if (n1 === 1) return one;
+          return many;
+        }
+
+        function releaseYear(dateStr) {
+          return typeof dateStr === "string" && /^\d{4}/.test(dateStr) ? dateStr.slice(0, 4) : "";
+        }
+
+        function makeArrowSvg() {
+          var svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+          svg.setAttribute("class", "icon");
+          svg.setAttribute("viewBox", "0 0 16 16");
+          svg.setAttribute("aria-hidden", "true");
+          var path = document.createElementNS("http://www.w3.org/2000/svg", "path");
+          path.setAttribute("d", "M5 11L11 5M6 5h5v5");
+          svg.appendChild(path);
+          return svg;
+        }
+
+        function makeEl(tag, className, text) {
+          var el = document.createElement(tag);
+          if (className) el.className = className;
+          if (text !== undefined) el.textContent = text;
+          return el;
+        }
+
+        function makeExternalLink(href, label) {
+          var a = makeEl("a", "textlink");
+          a.href = href;
+          a.target = "_blank";
+          a.rel = "noopener noreferrer";
+          a.appendChild(document.createTextNode(label));
+          a.appendChild(makeArrowSvg());
+          return a;
+        }
+
+        function signature(releases) {
+          return releases
+            .map(function (r) {
+              return [
+                r.status || "",
+                normalizeTitle(r.title),
+                r.releaseDate || "",
+                (r.sourceIds && r.sourceIds.appleMusic) || ""
+              ].join(":");
+            })
+            .join("|");
+        }
+
+        function formatCount(published, upcoming) {
+          var parts = [published.length + " " + pluralRu(published.length, "релиз", "релиза", "релизов")];
+          if (upcoming.length) parts.push(upcoming.length + " в работе");
+          var years = {};
+          published.forEach(function (r) {
+            var y = releaseYear(r.releaseDate);
+            if (y) years[y] = true;
+          });
+          var list = Object.keys(years).sort();
+          if (list.length === 1) parts.push(list[0]);
+          else if (list.length > 1) parts.push(list[0] + "–" + list[list.length - 1]);
+          return parts.join(", ");
+        }
+
+        function renderHero(latest) {
+          var current = document.querySelector(".hero .cover-card");
+          if (!current || !latest) return;
+          var fig = makeEl("figure", "cover-card");
+          var cover = safeCover(latest.cover);
+          if (cover) {
+            var img = document.createElement("img");
+            img.src = cover;
+            img.alt = "Обложка релиза «" + latest.title + "»";
+            img.width = 600;
+            img.height = 600;
+            img.setAttribute("fetchpriority", "high");
+            fig.appendChild(img);
+          }
+          var cap = makeEl("figcaption", "cover-caption");
+          var info = makeEl("div");
+          info.appendChild(makeEl("div", "cover-name", latest.title));
+          var typeLabel = TYPE_LABELS[latest.type] || "Сингл";
+          var yr = releaseYear(latest.releaseDate);
+          info.appendChild(makeEl("div", "cover-meta mono", yr ? typeLabel + ", " + yr : typeLabel));
+          cap.appendChild(info);
+
+          var status = makeEl("span", "cover-status mono");
+          var dot = makeEl("span", "status-dot");
+          dot.setAttribute("aria-hidden", "true");
+          status.appendChild(dot);
+          status.appendChild(document.createTextNode("Опубликован"));
+          cap.appendChild(status);
+          fig.appendChild(cap);
+          current.replaceWith(fig);
+        }
+
+        function renderPlatformLinks(rel) {
+          var box = makeEl("div", "track-links");
+          var links = rel.links || {};
+          PLATFORM_ORDER.forEach(function (pair) {
+            var url = safeUrl(links[pair[0]]);
+            if (url) box.appendChild(makeExternalLink(url, pair[1]));
+          });
+          return box;
+        }
+
+        function renderReleases(releases) {
+          var container = document.getElementById("releases-container");
+          if (!container) return;
+          var published = releases.filter(function (r) { return r.status === "published"; });
+          var upcoming = releases.filter(function (r) { return r.status !== "published"; });
+          var frag = document.createDocumentFragment();
+
+          var head = makeEl("header", "section-head");
+          head.appendChild(makeEl("h2", "display", "Релизы"));
+          head.appendChild(makeEl("p", "count mono", formatCount(published, upcoming)));
+          frag.appendChild(head);
+
+          if (published.length) {
+            var lead = published[0];
+            var article = makeEl("article", "lead-track");
+            var leadCover = safeCover(lead.cover);
+            if (leadCover) {
+              var art = makeEl("div", "lead-art");
+              var img = document.createElement("img");
+              img.loading = "lazy";
+              img.width = 600;
+              img.height = 600;
+              img.alt = "Обложка релиза «" + lead.title + "»";
+              img.src = leadCover;
+              art.appendChild(img);
+              article.appendChild(art);
+            }
+            var body = makeEl("div", "lead-body");
+            var meta = makeEl("p", "cat-meta mono");
+            meta.appendChild(makeEl("span", "cat-num", "01"));
+            var leadType = (TYPE_LABELS[lead.type] || "Сингл").toLowerCase();
+            var leadYear = releaseYear(lead.releaseDate);
+            meta.appendChild(
+              makeEl("span", "", "Опубликован, " + leadType + (leadYear ? ", " + leadYear : ""))
+            );
+            body.appendChild(meta);
+            body.appendChild(makeEl("h3", "display", lead.title));
+            if (lead.description) body.appendChild(makeEl("p", "track-desc", lead.description));
+            var linksEl = renderPlatformLinks(lead);
+            if (linksEl.childNodes.length) body.appendChild(linksEl);
+            article.appendChild(body);
+            frag.appendChild(article);
+          }
+
+          var rest = published.slice(1).concat(upcoming);
+          if (rest.length) {
+            var grid = makeEl("div", "catalogue-grid");
+            var startNum = published.length ? 2 : 1;
+            rest.forEach(function (rel, idx) {
+              var num = String(startNum + idx);
+              if (num.length < 2) num = "0" + num;
+              var isPub = rel.status === "published";
+              var card = makeEl("article", "cat-card");
+              var relType = (TYPE_LABELS[rel.type] || "Сингл").toLowerCase();
+              var relYear = releaseYear(rel.releaseDate);
+              var metaLabel = isPub
+                ? "Опубликован, " + relType + (relYear ? ", " + relYear : "")
+                : "В работе";
+              var cover = isPub ? safeCover(rel.cover) : "";
+
+              if (cover) {
+                var headRow = makeEl("div", "cat-head");
+                var thumb = document.createElement("img");
+                thumb.className = "cat-thumb";
+                thumb.loading = "lazy";
+                thumb.width = 56;
+                thumb.height = 56;
+                thumb.alt = "Обложка релиза «" + rel.title + "»";
+                thumb.src = cover;
+                headRow.appendChild(thumb);
+                var headText = makeEl("div", "cat-head-text");
+                var m1 = makeEl("p", "cat-meta mono");
+                m1.appendChild(makeEl("span", "cat-num", num));
+                m1.appendChild(makeEl("span", "", metaLabel));
+                headText.appendChild(m1);
+                headText.appendChild(makeEl("h3", "display", rel.title));
+                headRow.appendChild(headText);
+                card.appendChild(headRow);
+              } else {
+                var m2 = makeEl("p", "cat-meta mono");
+                m2.appendChild(makeEl("span", "cat-num", num));
+                m2.appendChild(makeEl("span", "", metaLabel));
+                card.appendChild(m2);
+                card.appendChild(makeEl("h3", "display", rel.title));
+              }
+
+              if (rel.description) card.appendChild(makeEl("p", "track-desc", rel.description));
+
+              if (isPub) {
+                card.appendChild(renderPlatformLinks(rel));
+              } else {
+                var linksBox = makeEl("div", "track-links");
+                var contact = makeEl("a", "textlink", "Связаться с артистом");
+                contact.href = "#contact";
+                linksBox.appendChild(contact);
+                card.appendChild(linksBox);
+              }
+              grid.appendChild(card);
+            });
+            frag.appendChild(grid);
+          }
+
+          container.textContent = "";
+          container.appendChild(frag);
+        }
+
+        function sortReleases(list) {
+          var pub = list.filter(function (r) { return r.status === "published"; });
+          var up = list.filter(function (r) { return r.status !== "published"; });
+          pub.sort(function (a, b) {
+            var da = a.releaseDate || "0000-00-00";
+            var db = b.releaseDate || "0000-00-00";
+            if (da !== db) return db.localeCompare(da);
+            return String(b.title || "").localeCompare(String(a.title || ""));
+          });
+          return pub.concat(up);
+        }
+
+        function fetchWithTimeout(url, ms) {
+          if (typeof AbortController === "undefined") {
+            return fetch(url);
+          }
+          var ctrl = new AbortController();
+          var timer = setTimeout(function () { ctrl.abort(); }, ms);
+          return fetch(url, { signal: ctrl.signal }).finally(function () {
+            clearTimeout(timer);
+          });
+        }
+
+        fetch("./releases.json")
+          .then(function (res) {
+            if (!res.ok) throw new Error("releases.json failed");
+            return res.json();
+          })
+          .then(function (catalog) {
+            var baseReleases = Array.isArray(catalog.releases) ? catalog.releases.slice() : [];
+            var baseSig = signature(baseReleases);
+            var artist = catalog.artist || {};
+            var appleId = artist.appleMusicId;
+            if (!appleId) return;
+
+            return fetchWithTimeout(
+              "https://itunes.apple.com/lookup?id=" + encodeURIComponent(appleId) + "&entity=album&country=RU",
+              4000
+            )
+              .then(function (res) {
+                if (!res.ok) throw new Error("iTunes lookup failed");
+                return res.json();
+              })
+              .then(function (data) {
+                var results = Array.isArray(data.results) ? data.results : [];
+                var changed = false;
+                var merged = baseReleases.map(function (r) {
+                  return {
+                    id: r.id,
+                    title: r.title,
+                    type: r.type,
+                    status: r.status,
+                    releaseDate: r.releaseDate,
+                    description: r.description,
+                    cover: r.cover,
+                    links: Object.assign({}, r.links || {}),
+                    sourceIds: Object.assign({}, r.sourceIds || {})
+                  };
+                });
+
+                results.forEach(function (row) {
+                  if (row.wrapperType !== "collection" || !row.collectionName) return;
+                  var parsed = stripSuffix(row.collectionName);
+                  if (!parsed.title) return;
+                  var cid = row.collectionId ? String(row.collectionId) : "";
+                  var norm = normalizeTitle(parsed.title);
+
+                  var match = null;
+                  for (var i = 0; i < merged.length; i++) {
+                    var r = merged[i];
+                    if (cid && r.sourceIds.appleMusic === cid) {
+                      match = r;
+                      break;
+                    }
+                    if (normalizeTitle(r.title) === norm) {
+                      match = r;
+                      break;
+                    }
+                  }
+
+                  var relType =
+                    parsed.suffix === "single" || row.trackCount === 1
+                      ? "single"
+                      : parsed.suffix === "ep" || (row.trackCount >= 2 && row.trackCount <= 6)
+                        ? "ep"
+                        : "album";
+                  var relDate = typeof row.releaseDate === "string" ? row.releaseDate.slice(0, 10) : null;
+                  var artUrl =
+                    typeof row.artworkUrl100 === "string"
+                      ? safeCover(row.artworkUrl100.replace(/\d+x\d+bb/, "600x600bb"))
+                      : "";
+                  var viewUrl = safeUrl(row.collectionViewUrl);
+
+                  if (!match) {
+                    var newLinks = {};
+                    if (viewUrl) newLinks.appleMusic = viewUrl;
+                    if (safeUrl(artist.spotifyUrl)) newLinks.spotify = safeUrl(artist.spotifyUrl);
+                    if (safeUrl(artist.yandexUrl)) newLinks.yandex = safeUrl(artist.yandexUrl);
+                    merged.push({
+                      id: cid || norm,
+                      title: parsed.title,
+                      type: relType,
+                      status: "published",
+                      releaseDate: relDate,
+                      description: "",
+                      cover: artUrl,
+                      links: newLinks,
+                      sourceIds: cid ? { appleMusic: cid } : {}
+                    });
+                    changed = true;
+                  } else if (match.status === "upcoming") {
+                    match.status = "published";
+                    if (relDate) match.releaseDate = relDate;
+                    if (cid) match.sourceIds.appleMusic = cid;
+                    if (viewUrl) match.links.appleMusic = viewUrl;
+                    if (!match.cover && artUrl) match.cover = artUrl;
+                    if (!match.links.yandex && safeUrl(artist.yandexUrl)) {
+                      match.links.yandex = safeUrl(artist.yandexUrl);
+                    }
+                    changed = true;
+                  }
+                });
+
+                if (!changed) return;
+                var sorted = sortReleases(merged);
+                if (signature(sorted) !== baseSig) {
+                  renderHero(sorted[0]);
+                  renderReleases(sorted);
+                }
+              });
+          })
+          .catch(function () {});
+      })();
+    </script>
   </body>
 </html>
+

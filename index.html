@@ -5,9 +5,28 @@
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <meta
       name="description"
-      content="Проекты OFficer: веб-разработка, студенческие сервисы, 2D RPG и музыка."
+      content="Проекты OFficer: веб-разработка, студенческие сервисы, 2D RPG и музыка"
     />
     <meta name="theme-color" content="#141415" />
+    <link rel="canonical" href="https://firstofficer1.github.io/portfolio/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="ru_RU" />
+    <meta property="og:title" content="OFficer — Сайты и сервисы для студентов" />
+    <meta
+      property="og:description"
+      content="Проекты OFficer: Studline, Электронное расписание, музыка OFficerYT и 2D RPG «Осколки вечности»"
+    />
+    <meta
+      property="og:url"
+      content="https://firstofficer1.github.io/portfolio/"
+    />
+    <meta
+      property="og:image"
+      content="https://firstofficer1.github.io/portfolio/og-image.png"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" href="icon.svg" type="image/svg+xml" />
     <title>OFficer — Сайты и сервисы для студентов</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -17,6 +36,23 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="look.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "OFficer",
+        "alternateName": "OFficerYT",
+        "url": "https://firstofficer1.github.io/portfolio/",
+        "email": "mailto:kirilabrashkin97@gmail.com",
+        "sameAs": [
+          "https://github.com/FirstOFficer1",
+          "https://t.me/OFficerYT",
+          "https://open.spotify.com/artist/528ZPjEq0iC5g765m1RNIS",
+          "https://music.yandex.ru/artist/27011042",
+          "https://vk.ru/club243983584"
+        ]
+      }
+    </script>
   </head>
   <body>
     <a class="skip" href="#main">К содержанию</a>
@@ -27,6 +63,7 @@
         <nav class="nav" aria-label="Разделы">
           <a href="#projects">Разработка</a>
           <a href="#creative">Творчество</a>
+          <a href="#contact">Контакты</a>
         </nav>
         <a
           class="top-link"
@@ -90,17 +127,17 @@
                 </a>
               </li>
               <li>
-                <a class="index-row" href="#creative">
+                <a class="index-row" href="#music">
                   <span class="index-num mono">03</span>
-                  <span class="index-title">Осколки вечности</span>
-                  <span class="index-tag mono">2D RPG</span>
+                  <span class="index-title">OFficerYT</span>
+                  <span class="index-tag mono">Музыка</span>
                 </a>
               </li>
               <li>
-                <a class="index-row" href="#creative">
+                <a class="index-row" href="#game">
                   <span class="index-num mono">04</span>
-                  <span class="index-title">Смятый лист</span>
-                  <span class="index-tag mono">Музыка</span>
+                  <span class="index-title">Осколки вечности</span>
+                  <span class="index-tag mono">2D RPG</span>
                 </a>
               </li>
             </ul>
@@ -124,6 +161,10 @@
               <figure class="shot-desktop">
                 <a
                   href="studline-desktop.jpg"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-lightbox
+                  data-caption="Studline — десктопная версия"
                   aria-label="Открыть десктопный скриншот Studline"
                 >
                   <img
@@ -138,6 +179,10 @@
               <figure class="shot-mobile">
                 <a
                   href="studline-mobile.jpg"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-lightbox
+                  data-caption="Studline — мобильная версия"
                   aria-label="Открыть мобильный скриншот Studline"
                 >
                   <img
@@ -154,7 +199,7 @@
             <div class="case-body">
               <p class="kicker mono">
                 <span class="kicker-num">01</span>
-                <span>Командный проект — HTML, CSS, Figma</span>
+                <span>Командный проект — HTML, CSS, JS, Figma</span>
               </p>
               <h3>Studline</h3>
               <p class="case-text">
@@ -251,11 +296,25 @@
               <div class="links">
                 <a
                   class="button primary sm"
+                  href="https://elschedule.ru/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Открыть сайт
+                  <svg class="icon" viewBox="0 0 16 16" aria-hidden="true">
+                    <path d="M5 11L11 5M6 5h5v5" />
+                  </svg>
+                </a>
+                <a
+                  class="textlink"
                   href="https://github.com/FirstOFficer1/bot#readme"
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  Код и описание
+                  Исходный код
+                  <svg class="icon" viewBox="0 0 16 16" aria-hidden="true">
+                    <path d="M5 11L11 5M6 5h5v5" />
+                  </svg>
                 </a>
               </div>
             </div>
@@ -271,67 +330,99 @@
           </header>
 
           <div class="shelf">
-            <article class="mini music-card">
+            <article class="mini music-card" id="music">
+              <!-- LATEST_MUSIC:START -->
               <img
                 class="cover-thumb"
-                src="https://i.scdn.co/image/ab67616d0000b273f6bbd022da5f79cdc747aca0"
+                src="music/covers/410.jpg"
                 width="88"
                 height="88"
                 loading="lazy"
-                alt="Обложка сингла «Смятый лист»"
+                alt="Обложка релиза «410»"
               />
               <div class="mini-body">
                 <p class="kicker mono">
-                  <span class="kicker-num">04</span>
+                  <span class="kicker-num">03</span>
                   <span>Музыка — OFficerYT</span>
                 </p>
-                <h3>Смятый лист</h3>
-                <p class="case-text">
-                  Первый опубликованный сингл под именем OFficerYT
-                </p>
+                <h3>OFficerYT</h3>
+                <p class="case-text">Последний сингл — «410» (2026), всего 2 релиза</p>
                 <div class="links">
                   <a
                     class="textlink"
-                    href="https://open.spotify.com/track/2d1PAYZQlg9bxmgdIfiwXv"
+                    href="https://open.spotify.com/track/2VcuwJAkEyLQKXsppOYm2S"
                     target="_blank"
                     rel="noopener noreferrer"
                   >
                     Spotify
-                    <svg class="icon" viewBox="0 0 16 16" aria-hidden="true">
-                      <path d="M5 11L11 5M6 5h5v5" />
-                    </svg>
+                    <svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11L11 5M6 5h5v5" /></svg>
                   </a>
                   <a
                     class="textlink"
-                    href="https://music.yandex.ru/album/45071510/track/158567105"
+                    href="https://music.yandex.ru/artist/27011042"
                     target="_blank"
                     rel="noopener noreferrer"
                   >
                     Яндекс Музыка
-                    <svg class="icon" viewBox="0 0 16 16" aria-hidden="true">
-                      <path d="M5 11L11 5M6 5h5v5" />
-                    </svg>
+                    <svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11L11 5M6 5h5v5" /></svg>
                   </a>
                   <a class="textlink" href="music/">
                     Сайт OFficerYT
-                    <svg class="icon" viewBox="0 0 16 16" aria-hidden="true">
-                      <path d="M5 11L11 5M6 5h5v5" />
-                    </svg>
+                    <svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11L11 5M6 5h5v5" /></svg>
                   </a>
                 </div>
               </div>
+              <!-- LATEST_MUSIC:END -->
             </article>
 
-            <article class="mini game-card">
+            <article class="mini game-card" id="game">
               <div class="mini-body">
                 <p class="kicker mono">
-                  <span class="kicker-num">03</span>
+                  <span class="kicker-num">04</span>
                   <span>Игра, в разработке</span>
                 </p>
                 <h3>Осколки вечности</h3>
-                <p class="case-text">2D RPG — личный игровой проект</p>
+                <p class="case-text">
+                  2D action-RPG в духе Soul Knight. Личный проект, который делаю
+                  в свободное время.
+                </p>
               </div>
             </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section contact-section" id="contact">
+        <div class="wrap">
+          <div class="contact-box">
+            <div>
+              <h2>На связи</h2>
+              <p class="contact-sub">Написать можно в Telegram или на почту</p>
+              <a
+                class="contact-email"
+                href="mailto:kirilabrashkin97@gmail.com"
+                >kirilabrashkin97@gmail.com</a
+              >
+            </div>
+            <div class="actions">
+              <a
+                class="button primary"
+                href="https://t.me/OFficerYT"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Telegram @OFficerYT
+                <svg class="icon" viewBox="0 0 16 16" aria-hidden="true">
+                  <path d="M5 11L11 5M6 5h5v5" />
+                </svg>
+              </a>
+              <a
+                class="button secondary"
+                href="mailto:kirilabrashkin97@gmail.com"
+              >
+                Написать письмо
+              </a>
+            </div>
           </div>
         </div>
       </section>
@@ -342,6 +433,13 @@
         <p>OFficer</p>
         <div class="foot-links">
           <a
+            href="https://t.me/OFficerYT"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Telegram</a
+          >
+          <a href="mailto:kirilabrashkin97@gmail.com">Почта</a>
+          <a
             href="https://github.com/FirstOFficer1"
             target="_blank"
             rel="noopener noreferrer"
@@ -351,5 +449,55 @@
         </div>
       </div>
     </footer>
+
+    <dialog class="lightbox" id="lightbox" aria-label="Просмотр скриншота">
+      <div class="lightbox-frame">
+        <div class="lightbox-bar">
+          <p class="lightbox-caption mono" id="lightbox-caption"></p>
+          <button
+            class="lightbox-close"
+            type="button"
+            id="lightbox-close"
+            aria-label="Закрыть просмотр"
+          >
+            Закрыть
+          </button>
+        </div>
+        <div class="lightbox-body">
+          <img id="lightbox-img" alt="" />
+        </div>
+      </div>
+    </dialog>
+
+    <script>
+      (function () {
+        var dialog = document.getElementById("lightbox");
+        if (!dialog || typeof dialog.showModal !== "function") return;
+        var img = document.getElementById("lightbox-img");
+        var caption = document.getElementById("lightbox-caption");
+        var closeBtn = document.getElementById("lightbox-close");
+
+        document.querySelectorAll("[data-lightbox]").forEach(function (link) {
+          link.addEventListener("click", function (event) {
+            event.preventDefault();
+            var thumb = link.querySelector("img");
+            img.src = link.getAttribute("href");
+            img.alt = thumb ? thumb.alt : "";
+            caption.textContent = link.getAttribute("data-caption") || "";
+            dialog.showModal();
+          });
+        });
+
+        closeBtn.addEventListener("click", function () {
+          dialog.close();
+        });
+
+        dialog.addEventListener("click", function (event) {
+          if (event.target === dialog) {
+            dialog.close();
+          }
+        });
+      })();
+    </script>
   </body>
 </html>

@@ -11,13 +11,15 @@
 - `music/releases.json` — каталог релизов (источник данных для статического рендера и клиентской догрузки)
 - `music/covers/` — локальные обложки релизов
 - `scripts/sync_releases.py` — скрипт синхронизации релизов (только стандартная библиотека Python 3)
-- `.github/workflows/sync-releases.yml` — ежедневное обновление каталога и HTML через GitHub Actions
+- `.github/workflows/sync-releases.yml` — ежедневная синхронизация каталога и автоматическая публикация сайта через GitHub Actions
 - `404.html` — страница ошибки для GitHub Pages
 - `og-image.png` — превью для ссылок в соцсетях и мессенджерах
 
 ## Автообновление релизов
 
-Workflow запускается каждый день в `06:00 UTC` (или вручную через вкладку Actions → `Sync OFficerYT releases` → `Run workflow`). Скрипт опрашивает:
+Синхронизация запускается каждый день в `06:00 UTC` (или вручную через вкладку Actions → `Sync OFficerYT releases and deploy Pages` → `Run workflow`). Workflow сохраняет изменения в `main`, формирует артефакт со статическими файлами и публикует его на GitHub Pages даже при отсутствии новых релизов. Обычные push в `main` публикуют сайт без повторного опроса музыкальных сервисов. Источник публикации: Settings → Pages → GitHub Actions.
+
+Скрипт опрашивает:
 
 1. Apple Music / iTunes Lookup API
 2. Deezer Public API
